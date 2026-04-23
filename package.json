@@ -1,0 +1,13 @@
+{
+  "name": "codegirls",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "abc": "node app.js"
+    
+  },
+  "keywords": [],
+  "author": "wajeeha",
+  "license": "ISC",
+  "description": "we are learning node js"
+}

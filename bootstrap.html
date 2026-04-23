@@ -1,0 +1,76 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Website</title>
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">MyWebsite</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN SECTION -->
+<section class="position-relative bg-primary text-white text-center d-flex align-items-center justify-content-center" style="height: 100vh;">
+  
+  <!-- Overlay content -->
+  <div class="position-relative z-3">
+    <h1 class="display-4 fw-bold">Welcome to My Website</h1>
+    <p class="lead">This is a simple Bootstrap layout without custom CSS.</p>
+    <a href="#" class="btn btn-light btn-lg">Get Started</a>
+  </div>
+
+</section>
+
+<!-- GALLERY -->
+<div class="container my-5">
+  <h2 class="text-center mb-4">Image Gallery</h2>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <img src="download.jfif" class="img-fluid rounded" alt="img1">
+    </div>
+
+    <div class="col-md-4">
+      <img src="download (2).jfif" class="img-fluid rounded" alt="img2">
+    </div>
+
+    <div class="col-md-4">
+      <img src="download (1).jfif" class="img-fluid rounded" alt="img3">
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+  <p class="mb-0">© 2026 MyWebsite | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
